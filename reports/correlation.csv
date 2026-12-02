@@ -1,0 +1,6 @@
+,quantity,unit_price,discount,customer_age,total_amount
+quantity,1.0,-0.023,-0.019,-0.002,0.28
+unit_price,-0.023,1.0,-0.009,-0.008,0.795
+discount,-0.019,-0.009,1.0,-0.002,-0.045
+customer_age,-0.002,-0.008,-0.002,1.0,-0.004
+total_amount,0.28,0.795,-0.045,-0.004,1.0
