@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: de-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: de_user
+      POSTGRES_PASSWORD: de_pass
+      POSTGRES_DB: sales_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - de_pgdata:/var/lib/postgresql/data
+
+volumes:
+  de_pgdata:
+    external: true
