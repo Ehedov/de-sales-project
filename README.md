@@ -43,6 +43,7 @@ de-sales-project/
 │   ├── stats_raw.csv / stats_clean.csv / correlation.csv
 │   ├── sql_results/Q1..Q6.csv
 │   └── figures/*.png
+├── docs/Yekun_Hesabat.docx          # yekun hesabat (Word)
 ├── main.py                          # bütün pipeline
 ├── docker-compose.yml
 ├── requirements.txt
@@ -122,6 +123,16 @@ Nəticə: **12 180 → 11 904** keyfiyyətli qeyd.
 |---|---|
 | ![Aylıq gəlir](reports/figures/01_monthly_revenue.png) | ![Kateqoriyalar](reports/figures/02_category_revenue.png) |
 | ![Kanallar](reports/figures/03_channel_comparison.png) | ![Paylanma](reports/figures/04_order_distribution.png) |
+
+## Yekun hesabat
+[docs/Yekun_Hesabat.docx](docs/Yekun_Hesabat.docx) faylında bunlar var:
+- annotasiya və giriş;
+- 13 elmi mənbə əsasında ədəbiyyat icmalı;
+- metodologiya, dataset, təmizləmə və NumPy statistikası;
+- PostgreSQL sxemi və SQL sorğuların nəticələri;
+- qrafiklərin şərhi;
+- müqayisəli təhlil: 2024 və 2025, kanallar, regionlar, mövsümilik, endirimlər, seqmentlər;
+- Git iş axını və nəticə.
 
 ## Git iş axını
 - `main` — stabil branch
